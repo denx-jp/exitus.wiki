@@ -1,1 +1,7 @@
-Welcome to the exitus wiki!
+## 目次
+- 制作アプリについての概略
+- コーディング規約
+- DB のモデル図
+- ディレクトリの説明
+    - Frontend
+    - backend
